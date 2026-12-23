@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: If you use these data, please cite the paper and this data set.
+type: dataset
+title: "GeomStatO4: one-point geometric statistics through fourth order"
+version: 1.0.0
+repository-code: https://github.com/banligo/geomstats
+authors:
+  - family-names: He
+    given-names: Yingqiu
+    orcid: https://orcid.org/0009-0000-4334-3781
+  - family-names: Matsubara
+    given-names: Takahiko
+    orcid: https://orcid.org/0000-0001-8221-5782
+preferred-citation:
+  type: article
+  title: "Higher-order one-point geometric statistics of non-Gaussian cosmological fields: Critical points, Minkowski functionals, stiff ridge and valley"
+  status: in-preparation
+  authors:
+    - family-names: He
+      given-names: Yingqiu
+      orcid: https://orcid.org/0009-0000-4334-3781
+    - family-names: Matsubara
+      given-names: Takahiko
+      orcid: https://orcid.org/0000-0001-8221-5782
